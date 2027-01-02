@@ -9,10 +9,10 @@ importers:
   .:
     devDependencies:
       '@rsdoctor/webpack-plugin':
-        specifier: ^1.6.3
+        specifier: ^1.6.5
         version: 1.6.5(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)(supports-color@10.2.2)(webpack@5.114.5)
       '@wasm-tool/wasm-pack-plugin':
-        specifier: ^1.1.0
+        specifier: ^1.7.0
         version: 1.7.0
       '@webassemblyjs/wasm-parser':
         specifier: ^1.14.1
@@ -24,13 +24,13 @@ importers:
         specifier: ^6.1.6
         version: 6.1.7
       webpack:
-        specifier: ^5.108.4
+        specifier: ^5.114.4
         version: 5.114.5(esbuild@0.28.2)(sharp@0.35.5(@types/node@26.6.12))(webpack-cli@7.3.4)
       webpack-cli:
-        specifier: ^7.2.2
+        specifier: ^7.3.4
         version: 7.3.4(webpack-dev-server@6.5.0)(webpack@5.114.5)
       webpack-dev-server:
-        specifier: ^6.0.0
+        specifier: ^6.4.1
         version: 6.5.0(supports-color@10.2.2)(webpack-cli@7.3.4)(webpack@5.114.5)
       wrangler:
         specifier: ^4.121.0
