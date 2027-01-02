@@ -19,6 +19,6 @@
     "webpack": "^5.114.4",
     "webpack-cli": "^7.3.4",
     "webpack-dev-server": "^6.4.1",
-    "wrangler": "^4.177.0"
+    "wrangler": "^4.121.0"
   }
 }
